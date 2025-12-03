@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Teko:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --primary: #dc2626; /* Rouge MMA */
+    --dark: #111827;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Typographie de marque */
+h1, h2, h3, .brand-font {
+    font-family: 'Teko', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Effet néon pour les titres principaux */
+.neon-text {
+    text-shadow: 0 0 10px rgba(220, 38, 38, 0.7);
+}
+
+/* Navigation */
+.nav-link {
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+}
+
+.nav-link.active {
+    color: #ef4444;
+    border-bottom: 2px solid #ef4444;
+}
+
+/* Animation d'apparition douce pour le contenu */
+main {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

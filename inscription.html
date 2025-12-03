@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Galactic MMA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <nav class="bg-gray-900 border-b border-gray-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img class="h-12 w-auto mr-3" src="images/logoPNG.PNG" alt="Galactic MMA Logo">
+                    <span class="text-3xl font-bold text-white tracking-wider brand-font"><span class="text-red-600">Galactic</span> MMA</span>
+                </a>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Présentation</a>
+                        <a href="evenement.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">L'Événement</a>
+                        <a href="programme.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Programme</a>
+                        <a href="infos.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Infos Pratiques</a>
+                        <a href="inscription.html" class="nav-link active bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-md text-lg font-medium shadow-lg shadow-red-900/50">Inscription</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="bg-gray-800 rounded-2xl shadow-xl overflow-hidden">
+                <div class="bg-red-600 py-6 px-8">
+                    <h2 class="text-3xl font-bold text-white text-center uppercase tracking-wide">Réserver ma place</h2>
+                    <p class="text-red-100 text-center mt-2">Rejoignez l'événement MMA de l'année à Nanterre</p>
+                </div>
+                
+                <form class="py-8 px-8 space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="nom" class="block text-sm font-medium text-gray-400 mb-1">Nom</label>
+                            <input type="text" id="nom" name="nom" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-red-500 transition-colors" placeholder="Votre nom" required>
+                        </div>
+                        <div>
+                            <label for="prenom" class="block text-sm font-medium text-gray-400 mb-1">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-red-500 transition-colors" placeholder="Votre prénom" required>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-400 mb-1">Email Universitaire</label>
+                        <input type="email" id="email" name="email" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-red-500 transition-colors" placeholder="prenom.nom@parisnanterre.fr" required>
+                    </div>
+
+                    <div>
+                        <label for="statut" class="block text-sm font-medium text-gray-400 mb-1">Statut</label>
+                        <select id="statut" name="statut" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-red-500 transition-colors">
+                            <option value="etudiant">Étudiant Nanterre (15€)</option>
+                            <option value="exterieur">Extérieur (25€)</option>
+                            <option value="vip">VIP / Partenaire</option>
+                        </select>
+                    </div>
+
+                    <div class="flex items-start">
+                        <input type="checkbox" id="news" name="news" class="mt-1 bg-gray-900 border-gray-700 text-red-600 rounded focus:ring-red-500">
+                        <label for="news" class="ml-2 text-sm text-gray-400">J'accepte de recevoir des informations sur les prochains événements STAPS.</label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-red-600 to-red-800 hover:from-red-500 hover:to-red-700 text-white font-bold py-3 rounded-lg shadow-lg transform transition hover:scale-105">
+                        Valider l'inscription
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+        <p>© 2024 Ayoub Messas - M2 STAPS MOS</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programme - Galactic MMA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <nav class="bg-gray-900 border-b border-gray-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img class="h-12 w-auto mr-3" src="images/logoPNG.PNG" alt="Galactic MMA Logo">
+                    <span class="text-3xl font-bold text-white tracking-wider brand-font"><span class="text-red-600">Galactic</span> MMA</span>
+                </a>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Présentation</a>
+                        <a href="evenement.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">L'Événement</a>
+                        <a href="programme.html" class="nav-link active text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Programme</a>
+                        <a href="infos.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Infos Pratiques</a>
+                        <a href="inscription.html" class="nav-link bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-md text-lg font-medium shadow-lg shadow-red-900/50">Inscription</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <h2 class="text-4xl font-bold text-white text-center mb-12">Programme de la Soirée</h2>
+
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-red-900"></div>
+
+                <!-- Item 1 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-between w-full">
+                        <div class="w-5/12 text-right pr-8">
+                            <h3 class="text-2xl font-bold text-red-500 brand-font">20h00</h3>
+                            <h4 class="text-xl text-white font-bold">Ouverture des Portes & Show DJ</h4>
+                            <p class="text-gray-400 mt-2">Début de l'ambiance avec DJ Set et installation du public.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-red-600 rounded-full border-4 border-gray-900 z-10"></div>
+                        <div class="w-5/12 pl-8"></div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-between w-full flex-row-reverse">
+                        <div class="w-5/12 text-left pl-8">
+                            <h3 class="text-2xl font-bold text-red-500 brand-font">20h30 - 22h00</h3>
+                            <h4 class="text-xl text-white font-bold">Combats Amateurs</h4>
+                            <p class="text-gray-400 mt-2">Tournoi étudiant et talents locaux dans la cage.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gray-700 rounded-full border-4 border-gray-900 z-10"></div>
+                        <div class="w-5/12 pr-8"></div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="relative mb-12">
+                    <div class="flex items-center justify-between w-full">
+                        <div class="w-5/12 text-right pr-8">
+                            <h3 class="text-2xl font-bold text-red-500 brand-font">22h00 - 22h30</h3>
+                            <h4 class="text-xl text-white font-bold">Entracte & Animations</h4>
+                            <p class="text-gray-400 mt-2">Showcase surprise, Foodtruck "Le petit sucré", Buvette associative.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gray-700 rounded-full border-4 border-gray-900 z-10"></div>
+                        <div class="w-5/12 pl-8"></div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="relative">
+                    <div class="flex items-center justify-between w-full flex-row-reverse">
+                        <div class="w-5/12 text-left pl-8">
+                            <h3 class="text-2xl font-bold text-red-500 brand-font">23h00</h3>
+                            <h4 class="text-xl text-white font-bold">MAIN EVENT - Combat Pro</h4>
+                            <p class="text-gray-400 mt-2">Le grand final diffusé sur Twitch.</p>
+                        </div>
+                        <div class="absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-red-600 rounded-full border-4 border-gray-900 z-10 shadow-lg shadow-red-500/50"></div>
+                        <div class="w-5/12 pr-8"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guests -->
+            <div class="mt-20">
+                <h3 class="text-3xl text-center text-white font-bold mb-8">Invités Spéciaux</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <div class="bg-gray-800 p-6 rounded-lg text-center">
+                        <div class="h-24 w-24 bg-gray-700 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl">👑</div>
+                        <h4 class="text-xl font-bold text-white">RebeuDeter</h4>
+                        <p class="text-gray-400">Streamer & Créateur</p>
+                    </div>
+                    <div class="bg-gray-800 p-6 rounded-lg text-center">
+                        <div class="h-24 w-24 bg-gray-700 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl">🥊</div>
+                        <h4 class="text-xl font-bold text-white">IbraTV</h4>
+                        <p class="text-gray-400">Youtuber & Organisateur MMA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+        <p>© 2024 Ayoub Messas - M2 STAPS MOS</p>
+    </footer>
+</body>
+</html>

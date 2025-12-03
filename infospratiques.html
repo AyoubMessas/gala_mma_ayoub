@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infos Pratiques - Galactic MMA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col min-h-screen">
+
+    <nav class="bg-gray-900 border-b border-gray-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex-shrink-0 flex items-center">
+                    <img class="h-12 w-auto mr-3" src="images/logoPNG.PNG" alt="Galactic MMA Logo">
+                    <span class="text-3xl font-bold text-white tracking-wider brand-font"><span class="text-red-600">Galactic</span> MMA</span>
+                </a>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="index.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Présentation</a>
+                        <a href="evenement.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">L'Événement</a>
+                        <a href="programme.html" class="nav-link text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Programme</a>
+                        <a href="infos.html" class="nav-link active text-gray-300 px-3 py-2 rounded-md text-lg font-medium">Infos Pratiques</a>
+                        <a href="inscription.html" class="nav-link bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-md text-lg font-medium shadow-lg shadow-red-900/50">Inscription</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Lieu & Map -->
+                <div>
+                    <h2 class="text-3xl font-bold text-white mb-6">Le Lieu</h2>
+                    <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg mb-6">
+                        <img src="images/ring_1200x1200.webp" class="w-full h-48 object-cover" alt="Ring MMA">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-red-500 mb-2">Palais des sports Maurice Thorez</h3>
+                            <p class="text-gray-300"><i class="fas fa-map-marker-alt mr-2"></i>136 Av. Frederic et Irene Joliot Curie, 92000 Nanterre</p>
+                            <p class="text-gray-400 mt-2 text-sm">Capacité : 3000 personnes</p>
+                        </div>
+                    </div>
+                    <!-- Placeholder pour Google Maps -->
+                    <div class="bg-gray-700 h-64 rounded-xl flex items-center justify-center border border-gray-600">
+                        <p class="text-gray-400 text-center"><i class="fas fa-map text-3xl mb-2 block"></i>Carte Google Maps</p>
+                    </div>
+                </div>
+
+                <!-- Détails Techniques -->
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold text-white mb-6">Détails de l'organisation</h2>
+                    
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-12 w-12 bg-red-900/30 rounded-lg flex items-center justify-center text-red-500">
+                            <i class="fas fa-shield-alt text-2xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-lg font-bold text-white">Sécurité Maximale</h4>
+                            <p class="text-gray-400">Agents de sécurité certifiés, présence de la Croix-Rouge et assurance complète pour tous les participants.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-12 w-12 bg-red-900/30 rounded-lg flex items-center justify-center text-red-500">
+                            <i class="fas fa-layer-group text-2xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-lg font-bold text-white">Équipement Pro</h4>
+                            <p class="text-gray-400">Cage MMA officielle en location, éclairage scénique, matériel d'échauffement professionnel.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 h-12 w-12 bg-red-900/30 rounded-lg flex items-center justify-center text-red-500">
+                            <i class="fas fa-hand-holding-heart text-2xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h4 class="text-lg font-bold text-white">Engagement Social</h4>
+                            <p class="text-gray-400">Redistribution des invendus alimentaires aux étudiants. Bénéfices reversés aux associations étudiantes.</p>
+                        </div>
+                    </div>
+
+                        <div class="mt-8 p-4 bg-gray-800 border border-gray-700 rounded-lg">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-gray-300">Prix Étudiant</span>
+                            <span class="text-2xl font-bold text-white">15€</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-300">Grand Public</span>
+                            <span class="text-2xl font-bold text-white">25€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+        <p>© 2024 Ayoub Messas - M2 STAPS MOS</p>
+    </footer>
+</body>
+</html>
